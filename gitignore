@@ -1,0 +1,80 @@
+# ============================================================
+# .gitignore para proyecto QML Nanomateriales
+# ============================================================
+
+# ── Credenciales y configuración sensible ───────────────────
+.env
+*.env
+config.py
+api_keys.txt
+**/credentials.json
+**/qiskit-ibm.json
+.qiskit/
+
+# ── Entornos virtuales ──────────────────────────────────────
+quno/
+venv/
+env/
+.venv/
+ENV/
+
+# ── Datos generados (se crean al ejecutar el notebook) ──────
+datos/
+*.csv
+*.npy
+*.pkl
+
+# ── Outputs de Jupyter ──────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Cache de Python ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ── Distribución / empaquetado ──────────────────────────────
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ── IDEs y editores ─────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Logs y archivos temporales ──────────────────────────────
+*.log
+*.tmp
+*.bak
+*.backup
+
+# ── Imágenes generadas (opcional) ───────────────────────────
+# Si quieres incluir las figuras del notebook en el repo,
+# comenta estas líneas. Por defecto se ignoran porque
+# se regeneran al ejecutar.
+# fase*.png
+
+# ── Archivos del sistema operativo ──────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini

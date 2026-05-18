@@ -1,0 +1,26 @@
+# ============================================================
+# QML para Nanomateriales — Dependencias del proyecto
+# Python: 3.11
+# ============================================================
+
+# Ciencia de datos
+pandas==2.1.4
+numpy==1.26.4
+matplotlib==3.8.2
+seaborn==0.13.2
+scikit-learn==1.4.0
+requests==2.31.0
+
+# Materials Project (datos reales DFT)
+mp-api==0.41.2
+
+# Computación cuántica — Qiskit ecosystem
+qiskit==1.0.2
+qiskit-aer==0.14.2
+qiskit-machine-learning==0.7.2
+qiskit-ibm-runtime>=0.20.0
+qiskit-algorithms==0.3.0
+
+# Jupyter para ejecutar el notebook
+jupyter>=1.0.0
+ipykernel>=6.0.0
